@@ -7,6 +7,10 @@ package servicedependency
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServiceDependency) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServiceDependency) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServiceDependency) validateGetStringMapAttributeParameters(te
 }
 
 func (s *jsiiProxy_ServiceDependency) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServiceDependency) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

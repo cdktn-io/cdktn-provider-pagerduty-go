@@ -7,6 +7,10 @@ package serviceeventrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServiceEventRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServiceEventRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServiceEventRule) validateGetStringMapAttributeParameters(ter
 }
 
 func (s *jsiiProxy_ServiceEventRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServiceEventRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

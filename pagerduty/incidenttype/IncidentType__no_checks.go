@@ -7,6 +7,10 @@ package incidenttype
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IncidentType) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IncidentType) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IncidentType) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (i *jsiiProxy_IncidentType) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IncidentType) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

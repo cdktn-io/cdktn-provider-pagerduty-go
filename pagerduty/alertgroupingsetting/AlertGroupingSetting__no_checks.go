@@ -7,6 +7,10 @@ package alertgroupingsetting
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AlertGroupingSetting) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AlertGroupingSetting) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AlertGroupingSetting) validateGetStringMapAttributeParameters
 }
 
 func (a *jsiiProxy_AlertGroupingSetting) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AlertGroupingSetting) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

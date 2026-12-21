@@ -7,6 +7,10 @@ package usercontactmethod
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (u *jsiiProxy_UserContactMethod) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (u *jsiiProxy_UserContactMethod) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (u *jsiiProxy_UserContactMethod) validateGetStringMapAttributeParameters(te
 }
 
 func (u *jsiiProxy_UserContactMethod) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (u *jsiiProxy_UserContactMethod) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

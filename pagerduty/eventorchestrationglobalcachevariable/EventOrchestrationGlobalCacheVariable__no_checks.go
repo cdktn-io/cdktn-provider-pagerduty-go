@@ -7,6 +7,10 @@ package eventorchestrationglobalcachevariable
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EventOrchestrationGlobalCacheVariable) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EventOrchestrationGlobalCacheVariable) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EventOrchestrationGlobalCacheVariable) validateGetStringMapAt
 }
 
 func (e *jsiiProxy_EventOrchestrationGlobalCacheVariable) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EventOrchestrationGlobalCacheVariable) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

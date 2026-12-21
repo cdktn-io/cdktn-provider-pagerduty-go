@@ -7,6 +7,10 @@ package datapagerdutyservicecustomfield
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataPagerdutyServiceCustomField) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataPagerdutyServiceCustomField) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataPagerdutyServiceCustomField) validateGetStringAttributePa
 }
 
 func (d *jsiiProxy_DataPagerdutyServiceCustomField) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataPagerdutyServiceCustomField) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

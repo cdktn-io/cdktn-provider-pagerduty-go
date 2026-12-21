@@ -7,6 +7,10 @@ package tagassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TagAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TagAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TagAssignment) validateGetStringMapAttributeParameters(terraf
 }
 
 func (t *jsiiProxy_TagAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TagAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

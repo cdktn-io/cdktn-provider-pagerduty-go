@@ -7,6 +7,10 @@ package usernotificationrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (u *jsiiProxy_UserNotificationRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (u *jsiiProxy_UserNotificationRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (u *jsiiProxy_UserNotificationRule) validateGetStringMapAttributeParameters
 }
 
 func (u *jsiiProxy_UserNotificationRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (u *jsiiProxy_UserNotificationRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

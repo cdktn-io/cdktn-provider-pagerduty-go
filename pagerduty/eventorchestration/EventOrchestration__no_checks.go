@@ -7,6 +7,10 @@ package eventorchestration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EventOrchestration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EventOrchestration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EventOrchestration) validateGetStringMapAttributeParameters(t
 }
 
 func (e *jsiiProxy_EventOrchestration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EventOrchestration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package webhooksubscription
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WebhookSubscription) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WebhookSubscription) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WebhookSubscription) validateGetStringMapAttributeParameters(
 }
 
 func (w *jsiiProxy_WebhookSubscription) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WebhookSubscription) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

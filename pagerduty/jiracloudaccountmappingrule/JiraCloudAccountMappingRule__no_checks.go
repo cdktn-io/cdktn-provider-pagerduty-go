@@ -7,6 +7,10 @@ package jiracloudaccountmappingrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (j *jsiiProxy_JiraCloudAccountMappingRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (j *jsiiProxy_JiraCloudAccountMappingRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (j *jsiiProxy_JiraCloudAccountMappingRule) validateGetStringMapAttributePar
 }
 
 func (j *jsiiProxy_JiraCloudAccountMappingRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_JiraCloudAccountMappingRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

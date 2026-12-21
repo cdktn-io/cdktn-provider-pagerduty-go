@@ -7,6 +7,10 @@ package userhandoffnotificationrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (u *jsiiProxy_UserHandoffNotificationRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (u *jsiiProxy_UserHandoffNotificationRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (u *jsiiProxy_UserHandoffNotificationRule) validateGetStringMapAttributePar
 }
 
 func (u *jsiiProxy_UserHandoffNotificationRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (u *jsiiProxy_UserHandoffNotificationRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

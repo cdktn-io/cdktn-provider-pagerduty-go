@@ -7,6 +7,10 @@ package datapagerdutyusercontactmethod
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataPagerdutyUserContactMethod) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataPagerdutyUserContactMethod) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataPagerdutyUserContactMethod) validateGetStringAttributePar
 }
 
 func (d *jsiiProxy_DataPagerdutyUserContactMethod) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataPagerdutyUserContactMethod) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

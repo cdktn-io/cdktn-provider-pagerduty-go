@@ -7,6 +7,10 @@ package eventrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EventRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EventRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EventRule) validateGetStringMapAttributeParameters(terraformA
 }
 
 func (e *jsiiProxy_EventRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EventRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

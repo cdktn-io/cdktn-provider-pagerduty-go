@@ -7,6 +7,10 @@ package businessservicesubscriber
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (b *jsiiProxy_BusinessServiceSubscriber) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (b *jsiiProxy_BusinessServiceSubscriber) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (b *jsiiProxy_BusinessServiceSubscriber) validateGetStringMapAttributeParam
 }
 
 func (b *jsiiProxy_BusinessServiceSubscriber) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (b *jsiiProxy_BusinessServiceSubscriber) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

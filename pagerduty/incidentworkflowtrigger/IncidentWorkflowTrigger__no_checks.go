@@ -7,6 +7,10 @@ package incidentworkflowtrigger
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IncidentWorkflowTrigger) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IncidentWorkflowTrigger) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IncidentWorkflowTrigger) validateGetStringMapAttributeParamet
 }
 
 func (i *jsiiProxy_IncidentWorkflowTrigger) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IncidentWorkflowTrigger) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

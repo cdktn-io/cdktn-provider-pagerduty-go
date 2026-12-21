@@ -7,6 +7,10 @@ package incidentcustomfieldoption
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IncidentCustomFieldOption) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IncidentCustomFieldOption) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IncidentCustomFieldOption) validateGetStringMapAttributeParam
 }
 
 func (i *jsiiProxy_IncidentCustomFieldOption) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IncidentCustomFieldOption) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

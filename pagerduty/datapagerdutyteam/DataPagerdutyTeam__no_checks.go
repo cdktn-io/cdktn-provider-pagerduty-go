@@ -7,6 +7,10 @@ package datapagerdutyteam
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataPagerdutyTeam) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataPagerdutyTeam) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataPagerdutyTeam) validateGetStringAttributeParameters(terra
 }
 
 func (d *jsiiProxy_DataPagerdutyTeam) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataPagerdutyTeam) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

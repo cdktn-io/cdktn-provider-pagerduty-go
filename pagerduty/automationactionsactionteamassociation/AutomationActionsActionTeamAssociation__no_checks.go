@@ -7,6 +7,10 @@ package automationactionsactionteamassociation
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AutomationActionsActionTeamAssociation) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AutomationActionsActionTeamAssociation) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AutomationActionsActionTeamAssociation) validateGetStringMapA
 }
 
 func (a *jsiiProxy_AutomationActionsActionTeamAssociation) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AutomationActionsActionTeamAssociation) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

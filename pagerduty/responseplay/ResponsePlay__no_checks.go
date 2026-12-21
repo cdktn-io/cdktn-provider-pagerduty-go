@@ -7,6 +7,10 @@ package responseplay
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_ResponsePlay) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_ResponsePlay) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_ResponsePlay) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (r *jsiiProxy_ResponsePlay) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_ResponsePlay) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

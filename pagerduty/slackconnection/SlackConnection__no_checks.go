@@ -7,6 +7,10 @@ package slackconnection
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SlackConnection) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SlackConnection) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SlackConnection) validateGetStringMapAttributeParameters(terr
 }
 
 func (s *jsiiProxy_SlackConnection) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SlackConnection) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

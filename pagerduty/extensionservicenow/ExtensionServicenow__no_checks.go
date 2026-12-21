@@ -7,6 +7,10 @@ package extensionservicenow
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_ExtensionServicenow) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_ExtensionServicenow) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_ExtensionServicenow) validateGetStringMapAttributeParameters(
 }
 
 func (e *jsiiProxy_ExtensionServicenow) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_ExtensionServicenow) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
